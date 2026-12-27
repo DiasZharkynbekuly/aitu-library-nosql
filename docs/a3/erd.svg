@@ -9,7 +9,6 @@ viewBox="0.00 0.00 795.34 710.20" xmlns="http://www.w3.org/2000/svg" xmlns:xlink
 <text text-anchor="middle" x="376.07" y="-647.8" font-family="DejaVu Sans" font-size="19.00">Conceptual ERD — Library management (6 entities)</text>
 <g id="node1" class="node">
 <title>author</title>
-<polygon fill="#dbe8f7" stroke="transparent" points="75.14,-607.5 75.14,-632.5 154.14,-632.5 154.14,-607.5 75.14,-607.5"/>
 <text text-anchor="start" x="79.14" y="-617.5" font-family="DejaVu Sans" font-weight="bold" font-size="15.00">AUTHOR</text>
 <text text-anchor="start" x="79.14" y="-591.5" font-family="DejaVu Sans" font-size="15.00">name</text>
 <text text-anchor="start" x="79.14" y="-574.5" font-family="DejaVu Sans" font-size="15.00">country</text>
@@ -17,7 +16,6 @@ viewBox="0.00 0.00 795.34 710.20" xmlns="http://www.w3.org/2000/svg" xmlns:xlink
 </g>
 <g id="node2" class="node">
 <title>book</title>
-<polygon fill="#dbe8f7" stroke="transparent" points="35.14,-438.5 35.14,-463.5 194.14,-463.5 194.14,-438.5 35.14,-438.5"/>
 <text text-anchor="start" x="63.14" y="-448.5" font-family="DejaVu Sans" font-weight="bold" font-size="15.00">BOOK (title)</text>
 <text text-anchor="start" x="39.14" y="-422.5" font-family="DejaVu Sans" font-size="15.00">isbn (PK)</text>
 <text text-anchor="start" x="39.14" y="-405.5" font-family="DejaVu Sans" font-size="15.00">title, edition, year</text>
@@ -34,7 +32,6 @@ viewBox="0.00 0.00 795.34 710.20" xmlns="http://www.w3.org/2000/svg" xmlns:xlink
 </g>
 <g id="node3" class="node">
 <title>copy</title>
-<polygon fill="#dbe8f7" stroke="transparent" points="45.14,-250 45.14,-275 190.14,-275 190.14,-250 45.14,-250"/>
 <text text-anchor="start" x="94.64" y="-260" font-family="DejaVu Sans" font-weight="bold" font-size="15.00">COPY</text>
 <text text-anchor="start" x="49.14" y="-234" font-family="DejaVu Sans" font-size="15.00">barcode (PK)</text>
 <text text-anchor="start" x="49.14" y="-217" font-family="DejaVu Sans" font-size="15.00">branch, shelf</text>
@@ -49,7 +46,6 @@ viewBox="0.00 0.00 795.34 710.20" xmlns="http://www.w3.org/2000/svg" xmlns:xlink
 </g>
 <g id="node6" class="node">
 <title>reservation</title>
-<polygon fill="#dbe8f7" stroke="transparent" points="248.14,-250 248.14,-275 391.14,-275 391.14,-250 248.14,-250"/>
 <text text-anchor="start" x="261.14" y="-260" font-family="DejaVu Sans" font-weight="bold" font-size="15.00">RESERVATION</text>
 <text text-anchor="start" x="252.14" y="-234" font-family="DejaVu Sans" font-size="15.00">createdAt, branch</text>
 <text text-anchor="start" x="252.14" y="-217" font-family="DejaVu Sans" font-size="15.00">status, notifiedAt</text>
@@ -64,7 +60,6 @@ viewBox="0.00 0.00 795.34 710.20" xmlns="http://www.w3.org/2000/svg" xmlns:xlink
 </g>
 <g id="node5" class="node">
 <title>loan</title>
-<polygon fill="#dbe8f7" stroke="transparent" points="217.14,-64 217.14,-89 382.14,-89 382.14,-64 217.14,-64"/>
 <text text-anchor="start" x="276.64" y="-74" font-family="DejaVu Sans" font-weight="bold" font-size="15.00">LOAN</text>
 <text text-anchor="start" x="221.14" y="-48" font-family="DejaVu Sans" font-size="15.00">loanedAt, dueDate</text>
 <text text-anchor="start" x="221.14" y="-31" font-family="DejaVu Sans" font-size="15.00">returnedAt, renewals</text>
@@ -80,7 +75,6 @@ viewBox="0.00 0.00 795.34 710.20" xmlns="http://www.w3.org/2000/svg" xmlns:xlink
 </g>
 <g id="node4" class="node">
 <title>member</title>
-<polygon fill="#dbe8f7" stroke="transparent" points="427.14,-438.5 427.14,-463.5 586.14,-463.5 586.14,-438.5 427.14,-438.5"/>
 <text text-anchor="start" x="469.64" y="-448.5" font-family="DejaVu Sans" font-weight="bold" font-size="15.00">MEMBER</text>
 <text text-anchor="start" x="431.14" y="-422.5" font-family="DejaVu Sans" font-size="15.00">cardNumber (PK)</text>
 <text text-anchor="start" x="431.14" y="-405.5" font-family="DejaVu Sans" font-size="15.00">fullName, email</text>
