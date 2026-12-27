@@ -1,0 +1,19 @@
+{
+  "_id": {"$oid": "6765a1f0c2b4e81a9d3f0a11"},
+  "isbn": "978-0-13-468599-1",
+  "title": "Database System Concepts",
+  "edition": 7,
+  "publisher": "McGraw-Hill",
+  "year": 2019,
+  "language": "en",
+  "subjects": ["databases", "computer science"],
+  "authors": [{"name": "Abraham Silberschatz"}, {"name": "Henry F. Korth"}, {"name": "S. Sudarshan"}],
+  "copies": [
+    {"barcode": "AITU-000412", "branch": "Main", "shelf": "C1-2-14", "status": "on_loan", "acquiredAt": {"$date": "2023-09-01T00:00:00Z"}},
+    {"barcode": "AITU-000413", "branch": "Main", "shelf": "C1-2-14", "status": "available", "acquiredAt": {"$date": "2023-09-01T00:00:00Z"}},
+    {"barcode": "AITU-002871", "branch": "Reading Hall", "shelf": "RH-1-03", "status": "reference_only", "acquiredAt": {"$date": "2025-02-10T00:00:00Z"}}
+  ],
+  "availableCopies": 1,
+  "stats": {"totalLoans": 37, "activeReservations": 2},
+  "createdAt": {"$date": "2023-09-01T08:30:00Z"}
+}

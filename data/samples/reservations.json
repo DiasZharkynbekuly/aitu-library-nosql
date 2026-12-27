@@ -1,0 +1,10 @@
+{
+  "_id": {"$oid": "6765a4c1c2b4e81a9d3f0d19"},
+  "book": {"_id": {"$oid": "6765a1f0c2b4e81a9d3f0a11"}, "title": "Database System Concepts"},
+  "member": {"_id": {"$oid": "6765a2a4c2b4e81a9d3f0b3c"}, "fullName": "Timur Akhmetov", "cardNumber": "M-250611"},
+  "branch": "Main",
+  "createdAt": {"$date": "2026-12-20T09:05:00Z"},
+  "status": "waiting",
+  "notifiedAt": null,
+  "expiresAt": null
+}

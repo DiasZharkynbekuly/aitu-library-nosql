@@ -1,0 +1,13 @@
+{
+  "_id": {"$oid": "6765a2a4c2b4e81a9d3f0b07"},
+  "cardNumber": "M-240178",
+  "fullName": "Aruzhan Bekova",
+  "email": "a.bekova@astanait.edu.kz",
+  "role": "student",
+  "group": "BDA-2409",
+  "status": "active",
+  "activeLoans": 2,
+  "maxLoans": 5,
+  "finesDue": {"$numberDecimal": "0.00"},
+  "registeredAt": {"$date": "2024-09-02T10:15:00Z"}
+}

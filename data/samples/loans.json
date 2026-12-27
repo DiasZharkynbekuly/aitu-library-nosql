@@ -1,0 +1,12 @@
+{
+  "_id": {"$oid": "6765a3b9c2b4e81a9d3f0c55"},
+  "copyBarcode": "AITU-000412",
+  "book": {"_id": {"$oid": "6765a1f0c2b4e81a9d3f0a11"}, "title": "Database System Concepts"},
+  "member": {"_id": {"$oid": "6765a2a4c2b4e81a9d3f0b07"}, "fullName": "Aruzhan Bekova", "cardNumber": "M-240178"},
+  "loanedAt": {"$date": "2026-12-14T11:20:00Z"},
+  "dueDate": {"$date": "2026-12-28T23:59:59Z"},
+  "returnedAt": null,
+  "renewals": 0,
+  "status": "active",
+  "issuedBy": "librarian.zhanna"
+}
