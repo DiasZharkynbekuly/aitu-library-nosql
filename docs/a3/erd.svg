@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+"http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="795pt" height="710pt"
+viewBox="0.00 0.00 795.34 710.20" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(21.6 688.6)">
+<title>ERD</title>
+<polygon fill="white" stroke="transparent" points="-21.6,21.6 -21.6,-688.6 773.74,-688.6 773.74,21.6 -21.6,21.6"/>
+<text text-anchor="middle" x="376.07" y="-647.8" font-family="DejaVu Sans" font-size="19.00">Conceptual ERD — Library management (6 entities)</text>
+<g id="node1" class="node">
+<title>author</title>
+<polygon fill="#dbe8f7" stroke="transparent" points="75.14,-607.5 75.14,-632.5 154.14,-632.5 154.14,-607.5 75.14,-607.5"/>
+<text text-anchor="start" x="79.14" y="-617.5" font-family="DejaVu Sans" font-weight="bold" font-size="15.00">AUTHOR</text>
+<text text-anchor="start" x="79.14" y="-591.5" font-family="DejaVu Sans" font-size="15.00">name</text>
+<text text-anchor="start" x="79.14" y="-574.5" font-family="DejaVu Sans" font-size="15.00">country</text>
+<polygon fill="none" stroke="black" points="73.64,-565 73.64,-634 154.64,-634 154.64,-565 73.64,-565"/>
+</g>
+<g id="node2" class="node">
+<title>book</title>
+<polygon fill="#dbe8f7" stroke="transparent" points="35.14,-438.5 35.14,-463.5 194.14,-463.5 194.14,-438.5 35.14,-438.5"/>
+<text text-anchor="start" x="63.14" y="-448.5" font-family="DejaVu Sans" font-weight="bold" font-size="15.00">BOOK (title)</text>
+<text text-anchor="start" x="39.14" y="-422.5" font-family="DejaVu Sans" font-size="15.00">isbn (PK)</text>
+<text text-anchor="start" x="39.14" y="-405.5" font-family="DejaVu Sans" font-size="15.00">title, edition, year</text>
+<text text-anchor="start" x="39.14" y="-388.5" font-family="DejaVu Sans" font-size="15.00">publisher, language</text>
+<text text-anchor="start" x="39.14" y="-371.5" font-family="DejaVu Sans" font-size="15.00">subjects</text>
+<polygon fill="none" stroke="black" points="33.64,-362 33.64,-465 194.64,-465 194.64,-362 33.64,-362"/>
+</g>
+<g id="edge1" class="edge">
+<title>author&#45;&#45;book</title>
+<path fill="none" stroke="black" d="M114.14,-560.82C114.14,-534.43 114.14,-498.75 114.14,-469.23"/>
+<text text-anchor="middle" x="209.14" y="-525.6" font-family="DejaVu Sans" font-size="13.00">writes</text>
+<text text-anchor="middle" x="209.14" y="-511.6" font-family="DejaVu Sans" font-size="13.00">M:N (1–5 authors per book;</text>
+<text text-anchor="middle" x="209.14" y="-497.6" font-family="DejaVu Sans" font-size="13.00">up to ~50 books per author)</text>
+</g>
+<g id="node3" class="node">
+<title>copy</title>
+<polygon fill="#dbe8f7" stroke="transparent" points="45.14,-250 45.14,-275 190.14,-275 190.14,-250 45.14,-250"/>
+<text text-anchor="start" x="94.64" y="-260" font-family="DejaVu Sans" font-weight="bold" font-size="15.00">COPY</text>
+<text text-anchor="start" x="49.14" y="-234" font-family="DejaVu Sans" font-size="15.00">barcode (PK)</text>
+<text text-anchor="start" x="49.14" y="-217" font-family="DejaVu Sans" font-size="15.00">branch, shelf</text>
+<text text-anchor="start" x="49.14" y="-200" font-family="DejaVu Sans" font-size="15.00">status, acquiredAt</text>
+<polygon fill="none" stroke="black" points="43.64,-190 43.64,-276 190.64,-276 190.64,-190 43.64,-190"/>
+</g>
+<g id="edge2" class="edge">
+<title>book&#45;&#45;copy</title>
+<path fill="none" stroke="black" d="M25.53,-365.48C5.22,-348.28 -7.22,-327.47 5.14,-305 12.41,-291.79 23.29,-280.69 35.46,-271.49"/>
+<text text-anchor="middle" x="95.14" y="-322.6" font-family="DejaVu Sans" font-size="13.00">has</text>
+<text text-anchor="middle" x="95.14" y="-308.6" font-family="DejaVu Sans" font-size="13.00">1:N (1–20 copies per book)</text>
+</g>
+<g id="node6" class="node">
+<title>reservation</title>
+<polygon fill="#dbe8f7" stroke="transparent" points="248.14,-250 248.14,-275 391.14,-275 391.14,-250 248.14,-250"/>
+<text text-anchor="start" x="261.14" y="-260" font-family="DejaVu Sans" font-weight="bold" font-size="15.00">RESERVATION</text>
+<text text-anchor="start" x="252.14" y="-234" font-family="DejaVu Sans" font-size="15.00">createdAt, branch</text>
+<text text-anchor="start" x="252.14" y="-217" font-family="DejaVu Sans" font-size="15.00">status, notifiedAt</text>
+<text text-anchor="start" x="252.14" y="-200" font-family="DejaVu Sans" font-size="15.00">expiresAt</text>
+<polygon fill="none" stroke="black" points="246.64,-190 246.64,-276 391.64,-276 391.64,-190 246.64,-190"/>
+</g>
+<g id="edge6" class="edge">
+<title>book&#45;&#45;reservation</title>
+<path fill="none" stroke="black" d="M164.89,-357.98C188.52,-332.68 212.14,-307.57 215.14,-305 225.11,-296.47 236.11,-288.04 247.13,-280.13"/>
+<text text-anchor="middle" x="304.64" y="-322.6" font-family="DejaVu Sans" font-size="13.00">is reserved in</text>
+<text text-anchor="middle" x="304.64" y="-308.6" font-family="DejaVu Sans" font-size="13.00">1:N (0–40 waiting per title)</text>
+</g>
+<g id="node5" class="node">
+<title>loan</title>
+<polygon fill="#dbe8f7" stroke="transparent" points="217.14,-64 217.14,-89 382.14,-89 382.14,-64 217.14,-64"/>
+<text text-anchor="start" x="276.64" y="-74" font-family="DejaVu Sans" font-weight="bold" font-size="15.00">LOAN</text>
+<text text-anchor="start" x="221.14" y="-48" font-family="DejaVu Sans" font-size="15.00">loanedAt, dueDate</text>
+<text text-anchor="start" x="221.14" y="-31" font-family="DejaVu Sans" font-size="15.00">returnedAt, renewals</text>
+<text text-anchor="start" x="221.14" y="-14" font-family="DejaVu Sans" font-size="15.00">status</text>
+<polygon fill="none" stroke="black" points="215.64,-4 215.64,-90 382.64,-90 382.64,-4 215.64,-4"/>
+</g>
+<g id="edge3" class="edge">
+<title>copy&#45;&#45;loan</title>
+<path fill="none" stroke="black" d="M163.07,-185.57C190.76,-157.57 225.91,-122.04 253.54,-94.1"/>
+<text text-anchor="middle" x="297.14" y="-150.6" font-family="DejaVu Sans" font-size="13.00">is lent in</text>
+<text text-anchor="middle" x="297.14" y="-136.6" font-family="DejaVu Sans" font-size="13.00">1:N (0–200 loans over</text>
+<text text-anchor="middle" x="297.14" y="-122.6" font-family="DejaVu Sans" font-size="13.00">the life of a copy)</text>
+</g>
+<g id="node4" class="node">
+<title>member</title>
+<polygon fill="#dbe8f7" stroke="transparent" points="427.14,-438.5 427.14,-463.5 586.14,-463.5 586.14,-438.5 427.14,-438.5"/>
+<text text-anchor="start" x="469.64" y="-448.5" font-family="DejaVu Sans" font-weight="bold" font-size="15.00">MEMBER</text>
+<text text-anchor="start" x="431.14" y="-422.5" font-family="DejaVu Sans" font-size="15.00">cardNumber (PK)</text>
+<text text-anchor="start" x="431.14" y="-405.5" font-family="DejaVu Sans" font-size="15.00">fullName, email</text>
+<text text-anchor="start" x="431.14" y="-388.5" font-family="DejaVu Sans" font-size="15.00">role, group, status</text>
+<text text-anchor="start" x="431.14" y="-371.5" font-family="DejaVu Sans" font-size="15.00">maxLoans, finesDue</text>
+<polygon fill="none" stroke="black" points="425.64,-362 425.64,-465 586.64,-465 586.64,-362 425.64,-362"/>
+</g>
+<g id="edge4" class="edge">
+<title>member&#45;&#45;loan</title>
+<path fill="none" stroke="black" d="M551.95,-357.88C560.72,-341.11 565.24,-322.48 558.14,-305 521.24,-214.18 434.31,-139.25 371.32,-94.19"/>
+<text text-anchor="middle" x="648.14" y="-243.6" font-family="DejaVu Sans" font-size="13.00">borrows</text>
+<text text-anchor="middle" x="648.14" y="-229.6" font-family="DejaVu Sans" font-size="13.00">1:N (≈10 per year, unbounded;</text>
+<text text-anchor="middle" x="648.14" y="-215.6" font-family="DejaVu Sans" font-size="13.00">max 5 active)</text>
+</g>
+<g id="edge5" class="edge">
+<title>member&#45;&#45;reservation</title>
+<path fill="none" stroke="black" d="M454.39,-357.76C437.69,-340.57 418.9,-321.72 401.14,-305 392.5,-296.87 383.15,-288.44 373.96,-280.35"/>
+<text text-anchor="middle" x="489.14" y="-322.6" font-family="DejaVu Sans" font-size="13.00">places</text>
+<text text-anchor="middle" x="489.14" y="-308.6" font-family="DejaVu Sans" font-size="13.00">1:N (max 3 active)</text>
+</g>
+</g>
+</svg>
